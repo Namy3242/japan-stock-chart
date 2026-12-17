@@ -1,0 +1,8 @@
+{
+  "description": "A TradingView-like charting app for viewing market charts and analyzing price movements.",
+  "entry": "client/dist/index.html",
+  "name": "チャートアプリ",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "tiyatoapuri"
+}

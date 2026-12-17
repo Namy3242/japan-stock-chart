@@ -1,0 +1,60 @@
+# Dependencies and package-manager caches
+node_modules/
+.bun-cache/
+.npm/
+.yarn/cache/
+.pnpm-store/
+
+# Build output
+dist/
+client/dist/
+client/dist-cvm/
+server/dist/
+.space-build/
+.space-build-cvm/
+coverage/
+*.tsbuildinfo
+*.tsbuildinfo.*
+
+# Local databases and application state
+app.db
+app.db-*
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+blobs/
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+credentials*.json
+*secret*.json
+*token*.json
+
+# Local planning notes that may contain personal context or local paths
+DATA-PLAN.md
+DATA-PLAN-DRAFT.md
+
+# Space / audit / sync metadata
+.harness/
+audits/
+.xmds-icon
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
+
+# Logs, caches, and temporary files
+*.log
+.cache/
+tmp/
+temp/
+.DS_Store
+Thumbs.db
