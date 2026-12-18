@@ -1,0 +1,23 @@
+name: バグ報告
+description: 表示や数値の不具合
+labels: ["type:bug"]
+body:
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 症状
+      description: 銘柄・時間足・操作手順を含める
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期待する表示・値
+      description: 根拠（取得元の表示値など）があれば併記する
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 環境
+      description: デスクトップ／モバイル、ブラウザ

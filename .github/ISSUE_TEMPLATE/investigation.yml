@@ -1,0 +1,22 @@
+name: 調査・設計
+description: 実装前に方針を決めるための調査
+labels: ["status:plan-review"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: 決めたいこと
+    validations:
+      required: true
+  - type: textarea
+    id: deliverable
+    attributes:
+      label: 成果物
+      description: 比較表、PoC結果、工数概算など。実装は含めない
+    validations:
+      required: true
+  - type: textarea
+    id: constraints
+    attributes:
+      label: 制約
+      description: 既存状態の保持、データ表示の区別、ライセンス等

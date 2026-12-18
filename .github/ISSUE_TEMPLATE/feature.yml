@@ -1,0 +1,27 @@
+name: 機能追加・改善
+description: チャートアプリへの機能追加や改善
+labels: ["type:feature"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: 何をできるようにしたいか
+      description: 利用者から見た変化を書く
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 受け入れ条件
+      description: 確認可能な形で箇条書きにする
+      placeholder: |
+        - [ ] 
+        - [ ] データの取得元と基準日時が画面に表示される
+        - [ ] 取得失敗時に捏造せず取得不可と表示される
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 補足・制約
+      description: 触ってほしくない箇所、既存状態の保持、推定・シミュレーション表示の扱いなど
